@@ -1,19 +1,38 @@
-
 :root {
   --brand-beige: #FBEAD6;
 }
 
 body {
- background-color: var(--brand-beige);
- font-family: "Roboto Condensed", sans-serif;
+  background-color: var(--brand-beige);
+  font-family: "Roboto Condensed", sans-serif;
 }
+
+.header-banner {
+  height: 640px;
+  width: 640px;
+}
+
+.badge {
+  margin-top: 27rem;
+}
+
+.navbar {
+  display: flex;
+}
+
+.navbar-item {
+  display: flex;
+}
+
+
 #info-sekce {
   font-size: 40px;
   font-weight: bold;
   color: #2C2C2C;
   text-align: center;
 }
-.moon{
-  width:540px;
-  height:540px;
+
+.moon {
+  width: 540px;
+  height: 540px;
 }
