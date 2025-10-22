@@ -1,9 +1,26 @@
-
 :root {
   --brand-beige: #FBEAD6;
 }
 
 body {
- background-color: var(--brand-beige);
- font-family: "Roboto Condensed", sans-serif;
+  background-color: var(--brand-beige);
+  font-family: "Roboto Condensed", sans-serif;
+}
+
+.header-banner {
+  height: 640px;
+  width: 640px;
+}
+
+.badge {
+  margin-top: 27rem;
+}
+
+.navbar {
+  display: flex;
+}
+
+.navbar-item {
+  display: flex;
+
 }
